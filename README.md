@@ -38,6 +38,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [0016-3sum-closest](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0018-4sum) |
 | [0905-sort-array-by-parity](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0905-sort-array-by-parity) |
+| [0986-interval-list-intersections](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0986-interval-list-intersections) |
 | [1861-rotating-the-box](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1861-rotating-the-box) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -66,6 +67,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [0165-compare-version-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0165-compare-version-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0633-sum-of-square-numbers) |
 | [0905-sort-array-by-parity](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0905-sort-array-by-parity) |
+| [0986-interval-list-intersections](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0986-interval-list-intersections) |
 | [1861-rotating-the-box](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1861-rotating-the-box) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -173,4 +175,8 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
