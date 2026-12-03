@@ -68,6 +68,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [0633-sum-of-square-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0633-sum-of-square-numbers) |
 | [0905-sort-array-by-parity](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0905-sort-array-by-parity) |
 | [0986-interval-list-intersections](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0986-interval-list-intersections) |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1861-rotating-the-box](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1861-rotating-the-box) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -142,6 +143,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 |  |
 | ------- |
 | [0633-sum-of-square-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0633-sum-of-square-numbers) |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [2540-minimum-common-value](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2540-minimum-common-value) |
 ## Simulation
 |  |
@@ -169,6 +171,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 |  |
 | ------- |
 | [0633-sum-of-square-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0633-sum-of-square-numbers) |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 ## Greedy
 |  |
 | ------- |
@@ -179,4 +182,8 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0986-interval-list-intersections) |
+## Interactive
+|  |
+| ------- |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 <!---LeetCode Topics End-->
