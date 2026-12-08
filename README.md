@@ -43,6 +43,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2200-find-all-k-distant-indices-in-an-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2460-apply-operations-to-an-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2460-apply-operations-to-an-array) |
@@ -75,6 +76,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2200-find-all-k-distant-indices-in-an-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2460-apply-operations-to-an-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2460-apply-operations-to-an-array) |
