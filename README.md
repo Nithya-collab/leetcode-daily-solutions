@@ -91,6 +91,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [3643-flip-square-submatrix-vertically](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3643-flip-square-submatrix-vertically) |
 | [3794-reverse-string-prefix](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -132,6 +133,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3794-reverse-string-prefix](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
