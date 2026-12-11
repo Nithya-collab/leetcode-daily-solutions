@@ -92,6 +92,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [3794-reverse-string-prefix](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Sorting
 |  |
 | ------- |
@@ -105,6 +106,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2465-number-of-distinct-averages](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2465-number-of-distinct-averages) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Linked List
 |  |
 | ------- |
@@ -134,6 +136,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [3794-reverse-string-prefix](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Sliding Window
 |  |
 | ------- |
