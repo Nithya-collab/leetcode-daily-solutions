@@ -89,6 +89,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3643-flip-square-submatrix-vertically](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3643-flip-square-submatrix-vertically) |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3794-reverse-string-prefix](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -133,6 +134,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [0165-compare-version-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0165-compare-version-numbers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3794-reverse-string-prefix](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -182,6 +184,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | ------- |
 | [0633-sum-of-square-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0633-sum-of-square-numbers) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 ## Greedy
 |  |
 | ------- |
@@ -196,4 +199,8 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 |  |
 | ------- |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 <!---LeetCode Topics End-->
