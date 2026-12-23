@@ -54,6 +54,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3643-flip-square-submatrix-vertically](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3643-flip-square-submatrix-vertically) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Two Pointers
@@ -89,6 +90,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3643-flip-square-submatrix-vertically](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3643-flip-square-submatrix-vertically) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3794-reverse-string-prefix](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3794-reverse-string-prefix) |
@@ -109,6 +111,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2465-number-of-distinct-averages](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2465-number-of-distinct-averages) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Linked List
 |  |
@@ -159,6 +162,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [0633-sum-of-square-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0633-sum-of-square-numbers) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [2540-minimum-common-value](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2540-minimum-common-value) |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Simulation
 |  |
 | ------- |
@@ -193,6 +197,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Sweep Line
 |  |
 | ------- |
