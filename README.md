@@ -71,6 +71,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [0151-reverse-words-in-a-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0165-compare-version-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0633-sum-of-square-numbers) |
+| [0647-palindromic-substrings](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0647-palindromic-substrings) |
 | [0905-sort-array-by-parity](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0905-sort-array-by-parity) |
 | [0986-interval-list-intersections](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0986-interval-list-intersections) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
@@ -139,6 +140,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0151-reverse-words-in-a-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0165-compare-version-numbers) |
+| [0647-palindromic-substrings](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0647-palindromic-substrings) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
@@ -212,4 +214,8 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 |  |
 | ------- |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0647-palindromic-substrings](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0647-palindromic-substrings) |
 <!---LeetCode Topics End-->
