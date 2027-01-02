@@ -61,6 +61,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0018-4sum) |
@@ -138,6 +139,7 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0165-compare-version-numbers) |
 | [0647-palindromic-substrings](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0647-palindromic-substrings) |
@@ -217,5 +219,10 @@ A systematic archive of daily problem-solving solutions across LeetCode Daily Ch
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0647-palindromic-substrings](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0647-palindromic-substrings) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Nithya-collab/leetcode-daily-solutions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
